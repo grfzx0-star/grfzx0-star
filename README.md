@@ -123,21 +123,19 @@ Windows device properties and WMI queries do not always provide sufficient evide
 
 ### Development Stack
 
-![C#](https://img.shields.io/badge/C%23-14-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Development-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![WPF](https://shields.io)
-![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-14-239120?logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Development-3776AB?logo=python&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-Desktop_UI-512BD4?logo=windows&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?logo=powershell&logoColor=white)
 
 ### Tools & Platforms
 
-![Git](https://img.shields.io/badge/Git-Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-Editor-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-### Engineering Focus
+![Git](https://img.shields.io/badge/Git-Version_Control-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-Editor-007ACC?logo=visualstudiocode&logoColor=white)
 
 * Windows Desktop Application Development
 * OCR & Document Processing
@@ -172,5 +170,5 @@ Build independent, reliable, multilingual desktop software that gives users full
 
 ### Badge Infrastructure
 
-[![Shields.io](https://img.shields.io/badge/Shields.io-Badges-4C1?style=for-the-badge&logo=shieldsdotio&logoColor=white)](https://shields.io/)
-[![Docker Hub](https://img.shields.io/badge/Docker_Hub-Shields_Image-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://hub.docker.com/r/shieldsio/shields)
+[![Shields.io](https://img.shields.io/badge/Shields.io-Badges-4C1?logo=shieldsdotio&logoColor=white)](https://shields.io/)
+[![Docker Hub](https://img.shields.io/badge/Docker_Hub-Shields_Image-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/shieldsio/shields)
