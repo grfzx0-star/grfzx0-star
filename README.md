@@ -19,23 +19,19 @@ Its primary mission is to help Windows users identify outdated or missing driver
 
 ---
 
-## 🌍 Language Support
+## 🌍 Languages & Localization
 
-The application is designed to support five interface languages:
+The application is designed to support three interface languages:
 
-| Language | Display Name | Interface Direction | Status |
-| :--- | :--- | :--- | :--- |
-| 🇩🇪 German | Deutsch | Left-to-Right (LTR) | Default |
-| 🇲🇦 Arabic | العربية | Right-to-Left (RTL) | Supported |
-| 🇬🇧 English | English | Left-to-Right (LTR) | Supported |
-| 🇫🇷 French | Français | Left-to-Right (LTR) | Supported |
-| 🇪🇸 Spanish | Español | Left-to-Right (LTR) | Supported |
+![German](https://img.shields.io/badge/German-DE-000000?logo=googletranslate&logoColor=white)
+![Arabic](https://img.shields.io/badge/Arabic-AR-008000?logo=googletranslate&logoColor=white)
+![English](https://img.shields.io/badge/English-EN-1E90FF?logo=googletranslate&logoColor=white)
 
-### Localization Principles
-* **Default Language:** German (`Deutsch`) is set as the default interface language.
-* **Native RTL Support:** Arabic (`العربية`) includes full Right-to-Left layout mirroring.
-* **User Control:** Users can switch their preferred interface language dynamically.
-* **Terminology Consistency:** Diagnostic and driver-management terms remain consistent across locales. *(Note: The detailed diagnostic catalog text is currently available in German and Arabic.)*
+### Development & Communication
+
+* 🇲🇦 **Arabic** (Native)
+* 🇩🇪 **German**
+* 🇬🇧 **English**
 
 ---
 
