@@ -1,117 +1,97 @@
-<div align="center">SaidLabs
+# 🚀 DriverMasterPro — AI-Powered Driver Management
 
-SAIDLABS — Independent Engineering. Responsible AI. Practical Innovation.
+![.NET](https://shields.io)
+![C#](https://shields.io)
+![Platform](https://shields.io)
+![UI](https://shields.io)
+![Status](https://shields.io)
 
-Building practical Windows desktop software and researching privacy-conscious, local-first AI technologies.
-
-<img src="https://img.shields.io/badge/Windows-10%2F11-0078D4?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows 10 and 11"/>
-<img src="https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 10"/>
-<img src="https://img.shields.io/badge/C%23-Development-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C Sharp"/>
-<img src="https://img.shields.io/badge/Python-Research-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/AI-Local--First-00A98F?style=for-the-badge&logo=probot&logoColor=white" alt="Local First AI"/>
-<img src="https://img.shields.io/badge/Open_Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Open Source"/></div>---
-
-👨‍💻 About
-
-SaidLabs is an independent software engineering and research initiative dedicated to building reliable desktop applications and exploring applied artificial intelligence.
-
-The focus is on privacy-conscious architecture, local execution, measurable engineering, and transparent technical documentation—clearly separating implemented capabilities from ongoing research goals.
+> **DriverMasterPro** is a modern Windows desktop engineering project focused on intelligent hardware diagnostics, accurate driver discovery, and safe, transparent driver lifecycle management.
 
 ---
 
-🚀 Featured Projects
+## 🎯 Engineering Philosophy
 
-<table>
-<tr>
-<td width="50%" valign="top">🖥️ DriverMasterPro
-
-<img src="https://img.shields.io/badge/Version-v0.1-0078D4?style=flat-square" alt="Version 0.1"/>
-<img src="https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows"/><br/><br/>
-
-A Windows desktop application for read-only Plug-and-Play device inventory using WMI and local SQLite storage.
-
-Technology: C# · .NET 10 · WPF · SQLite
-
-<a href="https://github.com/grfzx0-star/DriverMasterPro">Explore Repository →</a>
-
-</td>
-<td width="50%" valign="top">🎨 COLORText AI
-
-<img src="https://img.shields.io/badge/Focus-OCR_Research-8A2BE2?style=flat-square" alt="OCR Research"/>
-<img src="https://img.shields.io/badge/Architecture-Offline--First-00A98F?style=flat-square" alt="Offline First"/><br/><br/>
-
-Research project focused on OCR, text processing, Arabic and Maghrebi typography, RTL support, and color analysis.
-
-Research: OCR · Computer Vision · Arabic RTL · Color Science
-
-<a href="https://github.com/grfzx0-star/COLORText">Explore Repository →</a>
-
-</td>
-</tr>
-</table>---
-
-🔬 Research & Engineering Focus
-
-Area| Focus
-🤖 AI & Local AI| Offline inference workflows, lightweight models, and privacy-preserving integration
-📄 OCR & Computer Vision| Document layout analysis, screenshot text extraction, and visual recognition
-🖋️ Arabic & Maghrebi Typography| Script rendering, font shaping, and OCR challenges specific to Arabic scripts
-↔️ RTL Processing| Bidirectional text handling and native right-to-left user interfaces
-🎨 Color Science| Color space transformations, contrast evaluation, and image preprocessing
-🖥️ Windows Engineering| Native desktop utilities, WMI inventory, and local system telemetry
+Unlike traditional "black-box" driver updaters that blindly overwrite system files, **DriverMasterPro** is built on four core principles:
+1. **AI-Assisted Decisions:** Intelligent analysis rather than blind version matching.
+2. **Verified Packages Only:** Strict cryptographic validation from official vendor sources.
+3. **User-Controlled Execution:** Zero background installations without explicit user consent.
+4. **Full System Transparency:** Clear audit logs, risk assessments, and instant rollback capabilities.
 
 ---
 
-🧰 Technology Stack
+## 🏗️ Core Architecture (Current Foundation)
 
-<div align="center"><img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C Sharp"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10"/>
-<img src="https://img.shields.io/badge/WPF-Windows_Desktop-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="WPF"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
-<img src="https://img.shields.io/badge/WMI-System_Inventory-4479A1?style=flat-square" alt="WMI"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></div>- Languages: C# · Python
-- Frameworks: .NET 10 · WPF
-- Platform: Windows 10/11 (x64)
-- Storage: SQLite · Local-first architecture
-- Domains: OCR · Computer Vision · RTL Localization · Color Analysis
+The foundational layer of the application is built for performance, reliability, and offline data persistence:
+
+* **Hardware Inventory Engine:** Deep Plug-and-Play (PnP) device enumeration via **Windows Management Instrumentation (WMI)** to extract accurate device states, driver versions, and Hardware IDs.
+* **Local Persistence:** Lightweight **SQLite** database storing historical hardware scans, driver snapshots, and configuration changes locally.
+* **Native Desktop Stack:** Built with **C#**, **.NET 10**, and **Windows Presentation Foundation (WPF)** following clean MVVM architecture patterns.
 
 ---
 
-🛡️ Engineering Principles
+## 🗺️ Development Roadmap & Planned Features
 
-- Evidence Before Assumptions: Verify system behavior through measurable results rather than guesswork.
-- Privacy by Design: Keep user data local by default with zero unnecessary cloud dependencies.
-- Offline-First: Design tools for reliable local execution wherever technically practical.
-- Transparent Scope: Maintain a strict boundary between implemented features and research goals.
-- Reproducibility: Favor clean builds, verifiable tests, and clear technical documentation.
+### 🧠 Phase 1: AI Diagnostics & Intelligence *(Planned)*
+* **Error Code & Fault Explanation:** Translating cryptic Windows Device Manager error codes (e.g., Code 43, Code 10) into actionable human-readable diagnostics.
+* **Smart Hardware ID Matching:** Parsing complex `VEN_`, `DEV_`, and `SUBSYS_` strings to identify exact OEM components.
+* **Update Risk Assessment:** Evaluating release notes, known regressions, and system compatibility before recommending an update.
+* **Local AI Inference:** Integrating lightweight local LLMs (e.g., ONNX Runtime / Ollama) for privacy-first, offline troubleshooting assistance.
 
----
-
-🤝 Open to Collaboration
-
-Developers, AI researchers, engineers, and testers are welcome to collaborate.
-
-- Research Collaboration Areas: Arabic and Maghrebi OCR benchmarks, RTL interface testing, computer vision and image preprocessing, Windows desktop engineering, and privacy-conscious local AI.
-- How to Engage: Open an issue for reproducible bug reports, submit a documented pull request, or start a technical discussion.
+### 🛡️ Phase 2: Secure Driver Lifecycle Management *(Planned)*
+* **Trusted Source Discovery:** Fetching packages exclusively from verified OEM catalogs and Microsoft Update Catalog.
+* **Cryptographic Verification:** Automated SHA-256 hash checks and Authenticode digital signature validation prior to execution.
+* **Safe Installation & Recovery:** Automated Windows System Restore Point creation, silent INF deployment via `pnputil`, and post-install verification.
 
 ---
 
-📊 GitHub Statistics
+## 🛠️ Tech Stack
 
-<div align="center"><a href="https://github.com/grfzx0-star">
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=grfzx0-star&show_icons=true&hide_border=true&title_color=0078D4&icon_color=0078D4&text_color=768390&bg_color=00000000" alt="SaidLabs GitHub statistics"/>
-</a><a href="https://github.com/grfzx0-star">
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=grfzx0-star&layout=compact&hide_border=true&title_color=0078D4&text_color=768390&bg_color=00000000" alt="Most used programming languages"/>
-</a><br/><br/>
+| Layer | Technology |
+| :--- | :--- |
+| **Language & Runtime** | C# / .NET 10 |
+| **UI Framework** | WPF (Windows Presentation Foundation) |
+| **System Diagnostics** | WMI (`System.Management`) / Win32 APIs |
+| **Database** | SQLite (Entity Framework Core / Dapper) |
+| **AI Integration *(Planned)*** | ONNX Runtime / Local LLM Inference |
 
-<a href="https://github.com/grfzx0-star">
-<img src="https://img.shields.io/github/followers/grfzx0-star?label=Followers&style=for-the-badge&logo=github&color=0078D4" alt="GitHub followers"/>
-</a></div>---
+---
 
-<div align="center">SAIDLABS — Independent Engineering. Responsible AI. Practical Innovation.
+## 🚀 Getting Started (For Developers)
 
-Build · Develop · Innovate
+### Prerequisites
+* Windows 10 (21H2+) or Windows 11
+* [.NET 10 SDK](https://microsoft.com)
+* Visual Studio 2022 / 2026 (with *.NET desktop development* workload)
 
-</div>
+### Build & Run
+```bash
+# Clone the repository
+git clone https://github.com
+
+# Navigate to the project directory
+cd DriverMasterPro
+
+# Restore dependencies and build
+dotnet build
+
+# Run the application
+dotnet run --project src/DriverMasterPro.UI
+```
+
+---
+
+## ⚠️ Disclaimer
+
+**DriverMasterPro is currently in active early-stage development.** 
+AI-assisted diagnostics, automated driver downloads, and package installation workflows outlined in the roadmap represent architectural goals and are **not yet implemented** in the current build. Always back up critical data before testing system-level utilities.
+
+---
+
+## 🤝 Contributing
+
+Contributions, architectural suggestions, and bug reports are welcome! Feel free to open an **Issue** to discuss new ideas or submit a **Pull Request**.
+
+## 📄 License
+
+Distributed under the MIT License. See `LICENSE` for more information.
