@@ -12,7 +12,17 @@ DriverMasterPro is an independent Windows desktop application designed to discov
 ![Status](https://img.shields.io/badge/Status-Early_Development-orange)
 
 The project focuses on transparent device information, structured diagnostics, local data management, and user-controlled operations.
-$XmlNs = "http://www.w3.org/2000/svg"
+
+# Badge als XML laden
+[xml]$badge = Invoke-RestMethod -Uri "https://shields.io"
+
+# Namespace-Manager einrichten
+$ns = New-Object System.Xml.XmlNamespaceManager($badge.NameTable)
+$ns.AddNamespace("svg", "http://www.w3.org/2000/svg")
+
+# Textknoten aus dem SVG auslesen
+$badge.SelectNodes("//svg:text", $ns) | Select-Object -ExpandProperty "#text" -Unique
+
 
 > **Development status:** `v0.2 Foundation — Early Development`
 
