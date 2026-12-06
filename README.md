@@ -2,11 +2,11 @@
 
 **Windows Driver Management, Installation & Update Platform**
 
-[![.NET 10](https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
-[![C# 14](https://img.shields.io/badge/C%23-14-239120?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
-[![Platform Windows](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
-[![UI WPF](https://img.shields.io/badge/UI-WPF-512BD4?style=for-the-badge&logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/)
-[![Status Early Development](https://img.shields.io/badge/Status-Early_Development-orange?style=for-the-badge)](#3-driver-management-roadmap)
+[![.NET 10](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![C# 14](https://img.shields.io/badge/C%23-14-239120?logo=csharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
+[![Windows](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)](https://www.microsoft.com/windows)
+[![WPF](https://img.shields.io/badge/UI-WPF-512BD4)](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/)
+[![Early Development](https://img.shields.io/badge/Status-Early_Development-orange)](#3-driver-management-roadmap)
 
 > **Development Status:** `v0.2 Foundation — Early Development`  
 > ⚠️ **Current Safety Boundary:** The current `v0.2` release is strictly **read-only**. It inventories devices and saves local scan history, and does **not** yet download, install, update, disable, or remove drivers.
