@@ -39,14 +39,29 @@ The application is designed to support three interface languages:
 
 The core objective of DriverMasterPro is safe, auditable, and reliable Windows driver management across the complete driver lifecycle:
 
-1. **Discover** — Identify connected hardware and installed drivers.
-2. **Analyze** — Inspect driver versions, device status, and compatibility metadata.
-3. **Find** — Locate suitable driver packages from trusted sources.
-4. **Download** — Retrieve selected driver packages securely.
-5. **Verify** — Validate package checksums (SHA-256) and digital signatures.
-6. **Install** — Perform controlled driver installation with explicit user approval.
-7. **Update** — Replace outdated drivers with verified compatible versions.
-8. **Recover** — Support driver backup, restoration, and rollback workflows.
+1. Discover — Hardware & Driver Detection
+Automatically detect connected hardware, identify device models, enumerate installed drivers, and collect hardware identifiers (Hardware IDs).
+
+2. Analyze — Driver Assessment & Compatibility
+Evaluate installed driver versions, device status, hardware compatibility, digital signatures, and potential driver issues.
+
+3. Find — Trusted Driver Discovery
+Search for suitable driver packages using verified manufacturer sources, official vendor repositories, and trusted distribution channels.
+
+4. Download — Secure Package Retrieval
+Download selected driver packages through secure connections, validate source authenticity, and store packages in a controlled local repository.
+
+5. Verify — Integrity & Authenticity Validation
+Verify SHA-256 checksums, validate Authenticode digital signatures, inspect certificate chains, and detect package integrity violations.
+
+6. Install — Controlled Driver Deployment
+Install verified driver packages through Windows-supported installation mechanisms, with explicit user authorization and installation logging.
+
+7. Update — Intelligent Driver Management
+Identify outdated drivers, compare compatible versions, evaluate update relevance, and perform controlled upgrades while preventing unsuitable replacements.
+
+8. Recover — Backup, Restore & Rollback
+Support driver backups, restoration, rollback to previous versions, and recovery procedures in case of unsuccessful installations.
 
 ---
 
@@ -69,23 +84,26 @@ The current release establishes the read-only core architecture:
 
 The following table reflects the current engineering status versus planned milestones:
 
-| Capability | Status |
-| :--- | :--- |
-| Hardware Discovery | ✅ Implemented |
-| Installed Driver Inspection | 🏗️ Foundation |
-| Driver Version Comparison | 📋 Planned |
-| Missing Driver Detection | 📋 Planned |
-| Outdated Driver Detection | 📋 Planned |
-| Trusted Driver Source Search | 📋 Planned |
-| Driver Package Download | 📋 Planned |
-| Digital Signature Verification | 📋 Planned |
-| Package Integrity Validation | 📋 Planned |
-| Hardware Compatibility Validation | 📋 Planned |
-| Controlled Driver Installation | 📋 Planned |
-| Driver Update | 📋 Planned |
-| Driver Backup & Restore | 📋 Planned |
-| Safe Driver Rollback | 📋 Planned |
-| Driver Removal | 🔭 Future Consideration |
+DriverMasterPro - Implementation Status
+
+Capability                                      Status
+---------------------------------------------------------------
+Hardware Discovery                              Implemented
+Installed Driver Inspection                     Foundation
+Driver Version Comparison                       Planned
+Missing Driver Detection                        Planned
+Outdated Driver Detection                       Planned
+Trusted Driver Source Discovery                 Planned
+Driver Package Download                         Planned
+Digital Signature Verification                  Planned
+Package Integrity Validation (SHA-256)          Planned
+Hardware & OS Compatibility Validation          Planned
+Controlled Driver Installation                  Planned
+Driver Update Management                        Planned
+Driver Backup & Restore                         Planned
+Safe Driver Rollback                            Planned
+Driver Removal                                  Future Consideration
+---------------------------------------------------------------
 
 ---
 
