@@ -146,7 +146,14 @@ The roadmap represents engineering intentions, not guarantees of delivery. Featu
 DriverMasterPro is an independent software development project. It is not affiliated with, endorsed by, or associated with Microsoft or any hardware manufacturer.
 
 The application does not currently provide driver updates, automatic driver installation, or AI-powered diagnostics. Device information and diagnostic findings depend entirely on the data exposed by Windows and available hardware interfaces. Users remain responsible for decisions involving their operating system and hardware configuration.
-
+| Feature | Status |
+| :--- | :--- |
+| Driver Download | Planned |
+| Driver Installation | Planned |
+| Driver Package Signature Verification | Planned |
+| Driver Compatibility Validation | Planned |
+| Driver Backup & Restore | Planned |
+| Safe Driver Rollback | Planned |
 ## License
 
 See the repository's `LICENSE` file for licensing terms.
