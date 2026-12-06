@@ -41,25 +41,18 @@ The core objective of DriverMasterPro is safe, auditable, and reliable Windows d
 
 1. Discover — Hardware & Driver Detection
 Automatically detect connected hardware, identify device models, enumerate installed drivers, and collect hardware identifiers (Hardware IDs).
-
 2. Analyze — Driver Assessment & Compatibility
 Evaluate installed driver versions, device status, hardware compatibility, digital signatures, and potential driver issues.
-
 3. Find — Trusted Driver Discovery
 Search for suitable driver packages using verified manufacturer sources, official vendor repositories, and trusted distribution channels.
-
 4. Download — Secure Package Retrieval
 Download selected driver packages through secure connections, validate source authenticity, and store packages in a controlled local repository.
-
 5. Verify — Integrity & Authenticity Validation
 Verify SHA-256 checksums, validate Authenticode digital signatures, inspect certificate chains, and detect package integrity violations.
-
 6. Install — Controlled Driver Deployment
 Install verified driver packages through Windows-supported installation mechanisms, with explicit user authorization and installation logging.
-
 7. Update — Intelligent Driver Management
 Identify outdated drivers, compare compatible versions, evaluate update relevance, and perform controlled upgrades while preventing unsuitable replacements.
-
 8. Recover — Backup, Restore & Rollback
 Support driver backups, restoration, rollback to previous versions, and recovery procedures in case of unsuccessful installations.
 
@@ -104,7 +97,6 @@ Driver Backup & Restore                         Planned
 Safe Driver Rollback                            Planned
 Driver Removal                                  Future Consideration
 ---------------------------------------------------------------
-
 ---
 
 ## 4. Security & Safety Principles
@@ -122,7 +114,7 @@ Because driver modifications operate at the OS kernel and hardware boundary, saf
 
 ---
 
-## 5. Diagnostic Limitations
+## 5. Diagnostic Limitations (documented honestly)
 
 Windows device properties and WMI queries do not always provide sufficient evidence to conclusively determine the physical health or operational state of hardware:
 
@@ -146,11 +138,6 @@ Windows device properties and WMI queries do not always provide sufficient evide
 
 ### Tools & Platforms
 
-![Git](https://img.shields.io/badge/Git-Version_Control-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-Editor-007ACC?logo=visualstudiocode&logoColor=white)
-
 * Windows Desktop Application Development
 * OCR & Document Processing
 * Arabic RTL & Multilingual Interfaces
@@ -158,6 +145,10 @@ Windows device properties and WMI queries do not always provide sufficient evide
 * Software Testing, Quality Assurance & Evidence-Based Engineering
 * Privacy & Security by Design
 
+![Git](https://img.shields.io/badge/Git-Version_Control-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-Editor-007ACC?logo=visualstudiocode&logoColor=white)
 ---
 
 ## 🎯 Development Strategy
@@ -172,12 +163,19 @@ Our engineering philosophy is built around five core principles:
 
 ### Ecosystem Projects
 
-| Project | Primary Objective |
-| :--- | :--- |
-| **DriverMasterPro** | Safe, auditable Windows driver management and diagnostics |
-| **COLORText AI** | Offline OCR and intelligent color/text document processing |
-| **AEL (AI Engineering Lab)** | Isolated, evidence-driven experimentation and verification framework |
+Ecosystem Projects
 
+Project                       Primary Objective
+--------------------------------------------------------------------------------
+DriverMasterPro                Safe, auditable Windows driver management
+                               and diagnostics
+
+COLORText AI                   Offline OCR and intelligent color/text
+                               document processing
+
+AEL (AI Engineering Lab)       Isolated, evidence-driven experimentation
+                               and verification framework
+--------------------------------------------------------------------------------
 ### Long-Term Vision
 
 Build independent, reliable, multilingual desktop software that gives users full transparency and control over their data and operating systems.
