@@ -1,10 +1,10 @@
-# DriverMasterPro
 
 ![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)
-![C#](https://shields.io)
-![Platform](https://shields.io)
+![C#](https://img.shields.io/badge/C%23-14-239120?logo=csharp&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)
 ![UI](https://img.shields.io/badge/UI-WPF-512BD4)
-![Status](https://shields.io)
+![Status](https://img.shields.io/badge/Status-Early_Development-orange)
+
 
 **Transparent Windows Driver Diagnostics**
 
