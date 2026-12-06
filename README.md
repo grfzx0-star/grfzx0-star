@@ -1,97 +1,152 @@
-# 🚀 DriverMasterPro — AI-Powered Driver Management
+# DriverMasterPro
 
-![.NET](https://shields.io)
+![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)
 ![C#](https://shields.io)
 ![Platform](https://shields.io)
-![UI](https://shields.io)
+![UI](https://img.shields.io/badge/UI-WPF-512BD4)
 ![Status](https://shields.io)
 
-> **DriverMasterPro** is a modern Windows desktop engineering project focused on intelligent hardware diagnostics, accurate driver discovery, and safe, transparent driver lifecycle management.
+**Transparent Windows Driver Diagnostics**
+
+DriverMasterPro is an independent Windows desktop application designed to discover, inspect, and diagnose connected hardware devices through Windows Management Instrumentation (WMI).
+
+The project focuses on transparent device information, structured diagnostics, local data management, and user-controlled operations.
+
+> **Development status:** `v0.2 Foundation — Early Development`
 
 ---
 
-## 🎯 Engineering Philosophy
+## 1. Project Philosophy
 
-Unlike traditional "black-box" driver updaters that blindly overwrite system files, **DriverMasterPro** is built on four core principles:
-1. **AI-Assisted Decisions:** Intelligent analysis rather than blind version matching.
-2. **Verified Packages Only:** Strict cryptographic validation from official vendor sources.
-3. **User-Controlled Execution:** Zero background installations without explicit user consent.
-4. **Full System Transparency:** Clear audit logs, risk assessments, and instant rollback capabilities.
+DriverMasterPro follows three core principles:
 
----
+- **Transparency:** Present device information and diagnostic findings without overstating detection accuracy.
+- **Safety:** Keep device discovery and diagnostics strictly separate from potentially disruptive driver operations.
+- **Local-first:** Store application data locally and avoid unnecessary cloud dependencies.
 
-## 🏗️ Core Architecture (Current Foundation)
-
-The foundational layer of the application is built for performance, reliability, and offline data persistence:
-
-* **Hardware Inventory Engine:** Deep Plug-and-Play (PnP) device enumeration via **Windows Management Instrumentation (WMI)** to extract accurate device states, driver versions, and Hardware IDs.
-* **Local Persistence:** Lightweight **SQLite** database storing historical hardware scans, driver snapshots, and configuration changes locally.
-* **Native Desktop Stack:** Built with **C#**, **.NET 10**, and **Windows Presentation Foundation (WPF)** following clean MVVM architecture patterns.
+The project prioritizes reliability, verifiable results, and maintainable engineering over premature feature expansion.
 
 ---
 
-## 🗺️ Development Roadmap & Planned Features
+## 2. Current Features
 
-### 🧠 Phase 1: AI Diagnostics & Intelligence *(Planned)*
-* **Error Code & Fault Explanation:** Translating cryptic Windows Device Manager error codes (e.g., Code 43, Code 10) into actionable human-readable diagnostics.
-* **Smart Hardware ID Matching:** Parsing complex `VEN_`, `DEV_`, and `SUBSYS_` strings to identify exact OEM components.
-* **Update Risk Assessment:** Evaluating release notes, known regressions, and system compatibility before recommending an update.
-* **Local AI Inference:** Integrating lightweight local LLMs (e.g., ONNX Runtime / Ollama) for privacy-first, offline troubleshooting assistance.
+The current foundation includes:
 
-### 🛡️ Phase 2: Secure Driver Lifecycle Management *(Planned)*
-* **Trusted Source Discovery:** Fetching packages exclusively from verified OEM catalogs and Microsoft Update Catalog.
-* **Cryptographic Verification:** Automated SHA-256 hash checks and Authenticode digital signature validation prior to execution.
-* **Safe Installation & Recovery:** Automated Windows System Restore Point creation, silent INF deployment via `pnputil`, and post-install verification.
+- **Windows Hardware Discovery:** Read-only Plug-and-Play (PnP) device discovery through WMI.
+- **Structured Inventory:** Detailed device properties and status inspection.
+- **Rule-Based Diagnostics:** Local triage based on Windows `ConfigManagerErrorCode` and WMI status signals.
+- **Local Persistence:** SQLite database integration stored at `%LOCALAPPDATA%\DriverMasterPro\driver-master.db`.
+- **Native Desktop Interface:** WPF desktop UI with multilingual support (German default, Arabic/RTL, English, French, and Spanish).
+- **Offline Architecture:** Works completely offline with no cloud account required.
 
----
+### Diagnostic Limitations
 
-## 🛠️ Tech Stack
+Windows device properties do not always provide sufficient evidence to establish the physical identity, health, or operational condition of a device:
 
-| Layer | Technology |
-| :--- | :--- |
-| **Language & Runtime** | C# / .NET 10 |
-| **UI Framework** | WPF (Windows Presentation Foundation) |
-| **System Diagnostics** | WMI (`System.Management`) / Win32 APIs |
-| **Database** | SQLite (Entity Framework Core / Dapper) |
-| **AI Integration *(Planned)*** | ONNX Runtime / Local LLM Inference |
+- `ConfigManagerErrorCode` alone is not sufficient to establish a complete root-cause diagnosis.
+- `PNPDeviceID`, when available, provides an inventory key but does not independently prove physical device identity across scans.
+- Diagnostic outputs explicitly distinguish confirmed Windows signals from unavailable or inconclusive (`Unknown`) states.
 
 ---
 
-## 🚀 Getting Started (For Developers)
+## 3. Safety & Scope
 
-### Prerequisites
-* Windows 10 (21H2+) or Windows 11
-* [.NET 10 SDK](https://microsoft.com)
-* Visual Studio 2022 / 2026 (with *.NET desktop development* workload)
+DriverMasterPro currently operates strictly as a **read-only** discovery and diagnostics tool.
 
-### Build & Run
-```bash
-# Clone the repository
-git clone https://github.com
+The following operations are **outside** the current supported scope:
 
-# Navigate to the project directory
-cd DriverMasterPro
+- Automatic driver installation or updates.
+- Driver removal or disabling.
+- Unverified system-level modifications.
 
-# Restore dependencies and build
-dotnet build
+> Planned or researched capabilities are never presented as implemented functionality. Any future driver-management features require separate engineering, cryptographic verification, and safety workflows before implementation.
 
-# Run the application
-dotnet run --project src/DriverMasterPro.UI
+---
+
+## 4. Architecture & Technology Stack
+
+| Area | Technology | Status |
+| :--- | :--- | :--- |
+| **Desktop Interface** | WPF (Windows Presentation Foundation) | Implemented |
+| **Programming Language** | C# 14 | Implemented |
+| **Framework** | .NET 10 (Windows Desktop Runtime) | Implemented |
+| **Hardware Discovery** | Windows Management Instrumentation (WMI) | Implemented |
+| **Local Persistence** | SQLite | Implemented |
+| **Unit Testing** | .NET Test Infrastructure (Fake Inventory Provider) | Implemented |
+| **Integration Testing** | Live WMI Hardware Tests | Available (Manual) |
+| **AI Integration** | Local inference (framework TBD) | Research / Not Started |
+
+---
+
+## 5. Testing
+
+DriverMasterPro separates hardware-independent automated unit testing from live WMI integration testing:
+
+### Unit Tests (CI-Automated)
+Unit tests use a controlled Fake Inventory Provider to validate scanner logic, database transactions, localization, and diagnostics without requiring physical hardware:
+
+```powershell
+dotnet test .\tests\DriverMasterPro.Tests\DriverMasterPro.Tests.csproj -c Release
+```
+
+### Integration Tests (Manual / Hardware-Dependent)
+Integration tests exercise live Windows device discovery through WMI. This project is excluded from the main solution (`.sln`) and CI pipelines, and requires a Windows environment with real hardware:
+
+```powershell
+dotnet test .\tests\DriverMasterPro.IntegrationTests\DriverMasterPro.IntegrationTests.csproj -c Release
 ```
 
 ---
 
-## ⚠️ Disclaimer
+## 6. Getting Started
 
-**DriverMasterPro is currently in active early-stage development.** 
-AI-assisted diagnostics, automated driver downloads, and package installation workflows outlined in the roadmap represent architectural goals and are **not yet implemented** in the current build. Always back up critical data before testing system-level utilities.
+### Prerequisites
+- Windows 10 or Windows 11 (x64)
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) (10.0.100 or later)
+- Visual Studio 2026 or Visual Studio Code *(optional)*
+
+### Build & Run
+
+```powershell
+# Clone the repository
+git clone https://github.com/grfzx0-star/DriverMasterPro.git
+cd DriverMasterPro
+
+# Restore and build in Release mode
+dotnet restore
+dotnet build .\DriverMasterPro.csproj -c Release
+
+# Run the application
+dotnet run --project .\DriverMasterPro.csproj -c Release
+```
 
 ---
 
-## 🤝 Contributing
+## 7. Development Roadmap
 
-Contributions, architectural suggestions, and bug reports are welcome! Feel free to open an **Issue** to discuss new ideas or submit a **Pull Request**.
+The roadmap represents engineering intentions, not guarantees of delivery. Features are marked as implemented only when supported by verifiable code and test evidence.
 
-## 📄 License
+| Feature | Status |
+| :--- | :--- |
+| Core Application Foundation | Implemented |
+| WMI Device Discovery | Implemented |
+| Local SQLite Database & Scan History | Implemented |
+| Multilingual UI & RTL Support | Implemented |
+| Basic Error Code Diagnostics | Foundation |
+| Automated Unit Testing | Implemented |
+| Live WMI Integration Testing | Available |
+| Advanced Diagnostics & Catalog Expansion | Planned |
+| Local AI-Assisted Diagnostics | Research / Not Started |
+| Verified Driver Management | Future Consideration |
 
-Distributed under the MIT License. See `LICENSE` for more information.
+---
+
+## 8. Disclaimer
+
+DriverMasterPro is an independent software development project. It is not affiliated with, endorsed by, or associated with Microsoft or any hardware manufacturer.
+
+The application does not currently provide driver updates, automatic driver installation, or AI-powered diagnostics. Device information and diagnostic findings depend entirely on the data exposed by Windows and available hardware interfaces. Users remain responsible for decisions involving their operating system and hardware configuration.
+
+## License
+
+See the repository's `LICENSE` file for licensing terms.
