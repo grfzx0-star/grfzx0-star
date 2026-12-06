@@ -1,14 +1,15 @@
 
+
+**Transparent Windows Driver Diagnostics**
+
+DriverMasterPro is an independent Windows desktop application designed to discover, inspect, and diagnose connected hardware devices through Windows Management Instrumentation (WMI).
+
+
 ![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-14-239120?logo=csharp&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)
 ![UI](https://img.shields.io/badge/UI-WPF-512BD4)
 ![Status](https://img.shields.io/badge/Status-Early_Development-orange)
-
-
-**Transparent Windows Driver Diagnostics**
-
-DriverMasterPro is an independent Windows desktop application designed to discover, inspect, and diagnose connected hardware devices through Windows Management Instrumentation (WMI).
 
 The project focuses on transparent device information, structured diagnostics, local data management, and user-controlled operations.
 
