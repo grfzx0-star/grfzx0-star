@@ -6,7 +6,8 @@ Windows Desktop & Local-First AI Developer focused on deterministic diagnostics,
 
 ### 🚀 Featured Open-Source Project
 
-#### [DriverMasterPro](https://github.com/grfzx0-star/DriverMasterPro) — `v0.2 Foundation`
+#### [DriverMasterPro](https://github.com/grfzx0-star/DriverMasterPro)
+[![Version](https://img.shields.io/badge/Version-v0.2%20Foundation-0A7EA4?style=flat)](https://github.com/grfzx0-star/DriverMasterPro)
 A lightweight, **read-only** Windows hardware inventory and diagnostic utility built with **C#**, **.NET 10**, and **WPF (MVVM)**.
 
 * **Implemented Capabilities (`v0.2`):**
@@ -16,7 +17,8 @@ A lightweight, **read-only** Windows hardware inventory and diagnostic utility b
   * **Architecture & Quality:** Separation of UI and ViewModels, backed by automated Unit and Integration tests in GitHub Actions CI *(Note: Live hardware WMI queries are excluded from cloud CI runners)*.
 * **Planned Roadmap (Not Yet Implemented):**
   * Driver package backup and export.
-  * Controlled driver installation and rollback workflows.<br>
+  * Controlled driver installation and rollback workflows.
+    
    [![WPF MVVM](https://img.shields.io/badge/WPF-MVVM-512BD4?style=flat&logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/)
 [![SQLite](https://img.shields.io/badge/SQLite-Microsoft.Data.Sqlite-003B57?style=flat&logo=sqlite&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/standard/data/sqlite/)
 [![GitHub Actions](https://img.shields.io/github/actions/workflow/status/grfzx0-star/DriverMasterPro/dotnet.yml?branch=main&label=GitHub%20Actions%20CI&style=flat&logo=githubactions&logoColor=white)](https://github.com/grfzx0-star/DriverMasterPro/actions)
@@ -34,12 +36,13 @@ A lightweight, **read-only** Windows hardware inventory and diagnostic utility b
 | **AI & Local Tooling** | Python 3.15, Pydantic AI, Local OCR / VLM Workflows |
 | **Quality & DevOps** | xUnit, GitHub Actions CI, Deterministic & Read-Only Audits |
 
-![C#](https://img.shields.io/badge/C%23-14-239120?logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Development-3776AB?logo=python&logoColor=white)
-![WPF](https://img.shields.io/badge/WPF-Desktop_UI-512BD4?logo=windows&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?logo=powershell&logoColor=white)
+
+![C#](https://img.shields.io/badge/C%23-14-239120?style=flat&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Development-3776AB?style=flat&logo=python&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-Desktop_UI-512BD4?style=flat&logo=windows&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=flat&logo=sqlite&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?style=flat&logo=powershell&logoColor=white)
 
 * **Core Philosophy:** *Finish First, Optimize Later.* Every feature must be backed by verifiable build artifacts and passing CI checks before expanding scope.
 [![Core Philosophy](https://img.shields.io/badge/Finish_First-Optimize_Later-0A7EA4?style=flat)](#-development-strategy)
@@ -50,3 +53,5 @@ A lightweight, **read-only** Windows hardware inventory and diagnostic utility b
 * **COLORText AI:** Offline-first Windows 11 screenshot-to-rich-text utility *(In active development)*.
 * **05_Pydantic_AI:** Local structured AI agent experiments and governance workflows.
 * **UAS-Android:** Mobile utility project.
+
+
