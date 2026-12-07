@@ -2,6 +2,14 @@
 
 Windows Desktop & Local-First AI Developer focused on deterministic diagnostics, clean architecture (C# / .NET 10 / WPF), and offline-first utilities.
 
+> **DE:** Entwickler für Windows-Desktop-Anwendungen (C# / .NET 10 / WPF) und lokale KI-Werkzeuge mit Fokus auf deterministische Systemdiagnose und Offline-First-Architektur.
+
+<div dir="rtl" align="right">
+
+**AR:** مطوّر تطبيقات سطح المكتب لنظام Windows (C# / .NET 10 / WPF) وأدوات الذكاء الاصطناعي المحلية، مع التركيز على التشخيص الدقيق للأنظمة والعمل دون اتصال بالإنترنت (Offline-First).
+
+</div>
+
 ---
 
 ### 🚀 Featured Open-Source Project
