@@ -27,6 +27,7 @@ A lightweight, **read-only** Windows hardware inventory and diagnostic utility b
   * Driver package backup and export.
   * Controlled driver installation and rollback workflows.
     
+    
    [![WPF MVVM](https://img.shields.io/badge/WPF-MVVM-512BD4?style=flat&logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/)
 [![SQLite](https://img.shields.io/badge/SQLite-Microsoft.Data.Sqlite-003B57?style=flat&logo=sqlite&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/standard/data/sqlite/)
 [![GitHub Actions](https://img.shields.io/github/actions/workflow/status/grfzx0-star/DriverMasterPro/dotnet.yml?branch=main&label=GitHub%20Actions%20CI&style=flat&logo=githubactions&logoColor=white)](https://github.com/grfzx0-star/DriverMasterPro/actions)
@@ -60,6 +61,6 @@ A lightweight, **read-only** Windows hardware inventory and diagnostic utility b
 ### 🔒 Private & Active Workspaces
 * **COLORText AI:** Offline-first Windows 11 screenshot-to-rich-text utility *(In active development)*.
 * **05_Pydantic_AI:** Local structured AI agent experiments and governance workflows.
-* **UAS-Android:** Mobile utility project.
+* **UAS-Android:** Mobile utility project. [![Chromora](https://img.shields.io/badge/Chromora-4X-6C5CE7?style=flat&logo=googlechrome&logoColor=white)](https://github.com/grfzx0-star/chromora-4x-workspace)
 
 
