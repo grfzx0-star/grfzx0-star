@@ -1,4 +1,4 @@
-[![Engineering Memory](https://img.shields.io/badge/Engineering-Memory-0A7EA4?style=flat&logo=github&logoColor=white)](https://github.com/grfzx0-star)[![Local First](https://img.shields.io/badge/Architecture-Local--First-239120?style=flat)](#)
+[![Engineering Memory](https://img.shields.io/badge/Engineering-Memory-0A7EA4?style=flat&logo=github&logoColor=white)](https://github.com/grfzx0-star) [![Local First](https://img.shields.io/badge/Architecture-Local--First-239120?style=flat)](#)
 [![Read Only](https://img.shields.io/badge/Policy-Read--Only-success?style=flat)](#)
 [![Evidence Driven](https://img.shields.io/badge/Engineering-Evidence--Driven-512BD4?style=flat)](#)
 # Hi there, I'm grfzx0-star 👋
