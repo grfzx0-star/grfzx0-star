@@ -1,8 +1,6 @@
-[![Engineering Memory](https://img.shields.io/badge/Engineering-Memory-0A7EA4?style=flat&logo=github&logoColor=white)](https://github.com/grfzx0-star) [![Local First](https://img.shields.io/badge/Architecture-Local--First-239120?style=flat)](#) [![Read Only](https://img.shields.io/badge/Policy-Read--Only-success?style=flat)](#) [![Evidence Driven](https://img.shields.io/badge/Engineering-Evidence--Driven-512BD4?style=flat)](#) [![Version](https://img.shields.io/badge/Version-v0.2%20Foundation-0A7EA4?style=flat)](https://github.com/grfzx0-star/DriverMasterPro) [![Read Only Mode](https://img.shields.io/badge/Mode-Read--Only-success?style=flat)](#)  
-[![WPF MVVM](https://img.shields.io/badge/WPF-MVVM-512BD4?style=flat&logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/) [![SQLite Microsoft.Data.Sqlite](https://img.shields.io/badge/SQLite-Microsoft.Data.Sqlite-003B57?style=flat&logo=sqlite&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/standard/data/sqlite/) [![GitHub Actions CI](https://img.shields.io/github/actions/workflow/status/grfzx0-star/DriverMasterPro/dotnet.yml?branch=main&label=GitHub%20Actions%20CI&style=flat&logo=githubactions&logoColor=white)](https://github.com/grfzx0-star/DriverMasterPro/actions) ![C#](https://img.shields.io/badge/C%23-14-239120?style=flat&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=flat&logo=dotnet&logoColor=white)  
-![Python](https://img.shields.io/badge/Python-Development-3776AB?style=flat&logo=python&logoColor=white) ![WPF](https://img.shields.io/badge/WPF-Desktop_UI-512BD4?style=flat&logo=windows&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=flat&logo=sqlite&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?style=flat&logo=powershell&logoColor=white) [![Core Philosophy](https://img.shields.io/badge/Finish_First-Optimize_Later-0A7EA4?style=flat)](#-development-strategy) [![Chromora](https://img.shields.io/badge/Chromora-4X-blue?style=flat&logo=googlechrome&logoColor=white)](https://github.com/grfzx0-star/chromora-4x-workspace)
-
 # Hi there, I'm grfzx0-star 👋
+
+[![GitHub Repo](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/grfzx0-star/grfzx0-star)
 
 Windows Desktop & Local-First AI Developer focused on deterministic diagnostics, clean architecture (C# / .NET 10 / WPF), and offline-first utilities.
 
@@ -19,7 +17,7 @@ Windows Desktop & Local-First AI Developer focused on deterministic diagnostics,
 ### 🚀 Featured Open-Source Project
 
 #### [DriverMasterPro](https://github.com/grfzx0-star/DriverMasterPro)
-[![Version](https://img.shields.io/badge/Version-v0.2%20Foundation-0A7EA4?style=flat)](https://github.com/grfzx0-star/DriverMasterPro)
+
 A lightweight, **read-only** Windows hardware inventory and diagnostic utility built with **C#**, **.NET 10**, and **WPF (MVVM)**.
 
 * **Implemented Capabilities (`v0.2`):**
@@ -43,7 +41,6 @@ A lightweight, **read-only** Windows hardware inventory and diagnostic utility b
 | **Quality & DevOps** | xUnit, GitHub Actions CI, Deterministic & Read-Only Audits |
 
 * **Core Philosophy:** *Finish First, Optimize Later.* Every feature must be backed by verifiable build artifacts and passing CI checks before expanding scope.
-[![Core Philosophy](https://img.shields.io/badge/Finish_First-Optimize_Later-0A7EA4?style=flat)](#-development-strategy)
 
 ---
 
