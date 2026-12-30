@@ -54,7 +54,7 @@ A single index of the 12 repositories in this GitHub workspace. Each badge links
 | [![GS AI Intelligence Android](https://img.shields.io/badge/Android-GS_AI_Intelligence-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/grfzx0-star/GS-AI-Intelligence-Android) | Android AI intelligence dashboard | ![Public](https://img.shields.io/badge/PUBLIC-2DA44E?style=flat) |
 | [![GS AI Intelligence RC3](https://img.shields.io/badge/Android-GS_AI_Intelligence_RC3-0F766E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/grfzx0-star/gs-ai-intelligence-android-rc3) | Android AI Intelligence · RC3 source | ![Private](https://img.shields.io/badge/PRIVATE-8250DF?style=flat) |
 
-![Repositories](https://img.shields.io/badge/Repositories-12-0A7EA4?style=flat&logo=github&logoColor=white) ![Public](https://img.shields.io/badge/Public-8-2DA44E?style=flat) ![Private](https://img.shields.io/badge/Private-4-8250DF?style=flat)
+![Repositories](https://img.shields.io/badge/Repositories-12-0A7EA4?style=flat&logo=github&logoColor=white) ![Public](https://img.shields.io/badge/Public-7-2DA44E?style=flat) ![Private](https://img.shields.io/badge/Private-5-8250DF?style=flat)
 
 ### 🛠️ Tech Stack & Engineering Principles
 
