@@ -79,6 +79,28 @@ Includes deterministic offline skill routing and evaluation suites.
 
 ---
 
+## Community & Research References — 2027
+
+### [Pythonation — Python Arabic Community](https://github.com/Pythonation)
+
+Moroccan-associated creator/community reference, with Arabic-language educational content covering Python, AI, developer tools, and programming practice.
+
+- [YouTube — @PythonArab](https://www.youtube.com/@PythonArab)
+- [GitHub repositories](https://github.com/Pythonation?tab=repositories)
+- [Official media kit](https://pythonation.com/mediakit/ar/)
+
+**Comparative research tracks**
+
+| Track | Public reference projects | Comparison focus |
+|---|---|---|
+| Arabic OCR | [Mistral-Arabic-OCR-test](https://github.com/Pythonation/Mistral-Arabic-OCR-test) | OCR pipeline, language coverage, dependencies, online/API requirements |
+| Context Engineering | [misba7](https://github.com/Pythonation/misba7) · [Context-Engineering-for-AI-Coding](https://github.com/Pythonation/Context-Engineering-for-AI-Coding) | Context structure, reproducibility, evaluation, and agent workflow design |
+| Model Evaluation | [best-ai-models-2026](https://github.com/Pythonation/best-ai-models-2026) | Benchmark sources, ranking methodology, dated evidence, and reproducibility |
+
+**Status:** Reference added; comparative technical audit not yet completed. Links identify public material only and do not imply endorsement, affiliation, code reuse, or verified compatibility with my projects.
+
+---
+
 ## Tech Stack & Engineering Principles
 
 | Domain | Technologies |
