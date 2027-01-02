@@ -83,24 +83,24 @@ Includes deterministic offline skill routing and evaluation suites.
 
 ### [Pythonation — Python Arabic Community](https://github.com/Pythonation)
 
-Selected three public repositories for focused technical comparison with my projects.
+Three selected public references for focused technical comparison with my engineering work.
 
 - [YouTube — @PythonArab](https://www.youtube.com/@PythonArab)
 - [GitHub repositories](https://github.com/Pythonation?tab=repositories)
 
-| Selected project | Why it was selected | Relevant comparison area |
+| Track | Selected reference project | Comparison focus |
 |---|---|---|
-| [arabic-ocr-local](https://github.com/Pythonation/arabic-ocr-local) | Documents a local CPU-based Arabic OCR workflow, setup instructions, notebooks and raw test outputs. | COLORText AI / Personal OCR — offline processing, Arabic text fidelity, test corpus, accuracy and resource consumption. |
-| [Context-Engineering-for-AI-Coding](https://github.com/Pythonation/Context-Engineering-for-AI-Coding) | Defines explicit planning approval, incremental module delivery and a read-before-edit workflow in `GEMINI.md`. | GS-Agent-Skills — agent governance, authorization gates, project context and safe-edit procedures. |
-| [bitrix24-one-person-company](https://github.com/Pythonation/bitrix24-one-person-company) | Includes local simulation tests that declare no network, external services or credentials. | Engineering governance — deterministic tests, side-effect isolation, approval checks and safe workflow design. |
+| Local Arabic OCR | [arabic-ocr-local](https://github.com/Pythonation/arabic-ocr-local) | COLORText AI / Personal OCR — local CPU execution, model/runtime dependencies, test corpus, raw outputs, Arabic accuracy and resource use. |
+| Context Engineering | [Context-Engineering-for-AI-Coding](https://github.com/Pythonation/Context-Engineering-for-AI-Coding) | GS-Agent-Skills — project context, explicit approval gates, modular execution, safe editing and evaluation. |
+| Offline-safe workflow testing | [bitrix24-one-person-company](https://github.com/Pythonation/bitrix24-one-person-company) | Engineering governance — deterministic local tests, no-network simulation, side-effect isolation and authorization checks. |
 
 **Evidence limits**
 
-- The OCR repository's documented accuracy and performance claims have not been independently reproduced.
-- The context-engineering repository is a small instruction-based reference, not evidence of a complete tested agent framework.
-- The workflow repository includes simulation tests, but its full test coverage and CI status have not been independently verified.
+- The OCR repository documents a local CPU workflow and raw test outputs; its accuracy and performance claims have not been independently reproduced.
+- The context-engineering repository provides a compact `GEMINI.md` instruction protocol; it is not evidence of a complete tested agent framework.
+- The workflow repository includes local simulation tests; full coverage and CI status have not been independently verified.
 
-**Status:** Three references selected for further study. This is a research shortlist, not an endorsement, implementation dependency, or claim of technical superiority.
+**Status:** Three references selected for further study. This shortlist is not an endorsement, implementation dependency, or claim of technical superiority.
 
 ---
 
