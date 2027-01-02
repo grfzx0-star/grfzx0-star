@@ -83,21 +83,35 @@ Includes deterministic offline skill routing and evaluation suites.
 
 ### [Pythonation — Python Arabic Community](https://github.com/Pythonation)
 
-Moroccan-associated creator/community reference, with Arabic-language educational content covering Python, AI, developer tools, and programming practice.
+Moroccan-associated creator/community reference with Arabic educational content and public projects across Python, AI, OCR, agent workflows, and developer tooling.
 
 - [YouTube — @PythonArab](https://www.youtube.com/@PythonArab)
 - [GitHub repositories](https://github.com/Pythonation?tab=repositories)
-- [Official media kit](https://pythonation.com/mediakit/ar/)
 
 **Comparative research tracks**
 
 | Track | Public reference projects | Comparison focus |
 |---|---|---|
-| Arabic OCR | [Mistral-Arabic-OCR-test](https://github.com/Pythonation/Mistral-Arabic-OCR-test) | OCR pipeline, language coverage, dependencies, online/API requirements |
-| Context Engineering | [misba7](https://github.com/Pythonation/misba7) · [Context-Engineering-for-AI-Coding](https://github.com/Pythonation/Context-Engineering-for-AI-Coding) | Context structure, reproducibility, evaluation, and agent workflow design |
-| Model Evaluation | [best-ai-models-2026](https://github.com/Pythonation/best-ai-models-2026) | Benchmark sources, ranking methodology, dated evidence, and reproducibility |
+| Local Arabic OCR | [arabic-ocr-local](https://github.com/Pythonation/arabic-ocr-local) | CPU/local execution, model/runtime dependencies, test corpus, raw outputs, accuracy and resource use |
+| API-based Arabic OCR | [Mistral-Arabic-OCR-test](https://github.com/Pythonation/Mistral-Arabic-OCR-test) | OCR API workflow, batch conversion, retries, error handling, credential hygiene |
+| Context Engineering | [Context-Engineering-for-AI-Coding](https://github.com/Pythonation/Context-Engineering-for-AI-Coding) · [misba7](https://github.com/Pythonation/misba7) | Context structure, approval gates, modular execution, reproducibility and evaluation |
+| Multi-agent applications | [ai-legal-agent-arabic](https://github.com/Pythonation/ai-legal-agent-arabic) · [smart-investor](https://github.com/Pythonation/smart-investor) | Orchestration, parallel execution, persistence, validation and failure handling |
+| AI-enabled applications | [Customer-Call-Analysis](https://github.com/Pythonation/Customer-Call-Analysis) · [ideogram-pod-factory](https://github.com/Pythonation/ideogram-pod-factory) | Media workflows, external API dependencies, data handling and operational controls |
+| Agent-assisted 3D/Web | [saql-3d-stores](https://github.com/Pythonation/saql-3d-stores) | Reusable agent instructions, C++-only asset workflow, WebGL integration |
+| Offline-safe workflow testing | [bitrix24-one-person-company](https://github.com/Pythonation/bitrix24-one-person-company) | In-memory simulation, no-network tests, approval gates and side-effect control |
+| Model evaluation | [AI-Model-Prompts-and-Code-Repository](https://github.com/Pythonation/AI-Model-Prompts-and-Code-Repository) · [best-ai-models-2026](https://github.com/Pythonation/best-ai-models-2026) | Arabic test prompts, benchmark sources, ranking methodology, dated evidence and reproducibility |
+| Arabic prompting and research | [Arabic-COT-prompt-Framework](https://github.com/Pythonation/Arabic-COT-prompt-Framework-) · [advanced-search-prompt](https://github.com/Pythonation/advanced-search-prompt) | Prompt design, source selection, research workflow and limitations |
 
-**Status:** Reference added; comparative technical audit not yet completed. Links identify public material only and do not imply endorsement, affiliation, code reuse, or verified compatibility with my projects.
+**Initial evidence notes**
+
+- `arabic-ocr-local` documents a local CPU workflow and raw test outputs; its README and `requirements.txt` were inspected. Accuracy and performance claims remain unverified independently.
+- `Mistral-Arabic-OCR-test` depends on the Mistral API. Its `docconv.py` contains a hard-coded credential-like value. Treat it as potentially exposed; do not use it. The repository owner should revoke/rotate it and review repository history.
+- `Context-Engineering-for-AI-Coding` has a `GEMINI.md` protocol covering planning approval, incremental modules and safe editing. The inspected default-branch tree is very small; it is not evidence of a complete tested agent framework.
+- `misba7` is a conceptual five-part context-engineering framework; its presence alone does not demonstrate executable tooling or measured performance.
+- `bitrix24-one-person-company` includes local simulation tests that declare no network, external services or credentials; test coverage and actual CI status have not been independently established.
+- The multi-agent application READMEs describe intended architectures. Code inspection found concrete Flask/SQLite and `asyncio.gather` flows, but no end-to-end reliability or security verification was performed.
+
+**Status:** Public research references recorded; comparative technical audit not completed. Links do not imply endorsement, affiliation, code reuse, or verified compatibility with my projects.
 
 ---
 
